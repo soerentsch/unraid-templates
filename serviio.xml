@@ -11,7 +11,7 @@
   <Overview>Serviio media and DLNA server. Based on Alpine Linux Edge</Overview>
   <Category>MediaApp:Video MediaApp:Music MediaApp:Photos MediaServer:Video MediaServer:Music MediaServer:Photos</Category>
   <WebUI>http://[IP]:[PORT:23423]/console</WebUI>
-  <Icon>https://i.imgur.com/Pcals31.png</Icon>
+  <Icon>https://raw.githubusercontent.com/soerentsch/unraid-templates/main/images/serviio-icon.png</Icon>
   <Description>Serviio is a freeware media server designed to let users stream music, video, or image files to DLNA compliant televisions, Blu-ray players, game consoles, and Android or Windows Mobile devices on a home network.&#xD;
     Make be sure to give it some then restart the container at least once. If you want to use a custom config you need to map the path: /opt/serviio/config to your AppData install directory.</Description>
   <Date>2026-11-24</Date>
